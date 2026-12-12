@@ -18,9 +18,9 @@ class OrangeType(ChannelType):
     courier_url = r"^or/(?P<uuid>[a-z0-9\-]+)/(?P<action>status|receive)$"
     schemes = [URN.TEL_SCHEME]
 
-    claim_blurb = _(
-        "If you have an %(link)s number, you can connect it to communicate with your contacts."
-    ) % {"link": '<a target="_blank" href="https://developer.orange.com/apis/sms/">Orange</a>'}
+    claim_blurb = _("If you have an %(link)s number, you can connect it to communicate with your contacts.") % {
+        "link": '<a target="_blank" href="https://developer.orange.com/apis/sms/">Orange</a>'
+    }
     claim_view = ClaimView
 
     config_ui = ConfigUI(
