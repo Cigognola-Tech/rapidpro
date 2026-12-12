@@ -139,7 +139,9 @@ def send_temba_email(subject, text, html, from_email, recipient_list, connection
         print(f"To: {', '.join(recipient_list)}")
         print(f"From: {from_email}")
         print(f"Subject: {subject}")
-        print(f"EMAIL_HOST={getattr(settings, 'EMAIL_HOST', None)!r} backend={getattr(settings, 'EMAIL_BACKEND', 'smtp')!r}")
+        print(
+            f"EMAIL_HOST={getattr(settings, 'EMAIL_HOST', None)!r} backend={getattr(settings, 'EMAIL_BACKEND', 'smtp')!r}"
+        )
         print()
         print(text)
         print("------------------------------------------------------------------------")

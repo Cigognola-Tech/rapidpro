@@ -866,9 +866,7 @@ class Contact(LegacyUUIDMixin, SmartModel):
                 output = session.output_json
             except Exception:  # pragma: no cover
                 # S3/auth failures must not 500 the whole contact history page
-                logger.warning(
-                    "Skipping session %s output while building contact history", session.uuid, exc_info=True
-                )
+                logger.warning("Skipping session %s output while building contact history", session.uuid, exc_info=True)
                 continue
 
             if not output:
