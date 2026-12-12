@@ -874,6 +874,7 @@ CHANNEL_TYPES = [
     "temba.channels.types.mtn.MtnType",
     "temba.channels.types.mtarget.MtargetType",
     "temba.channels.types.novo.NovoType",
+    "temba.channels.types.orange.OrangeType",
     "temba.channels.types.playmobile.PlayMobileType",
     "temba.channels.types.plivo.PlivoType",
     "temba.channels.types.redrabbit.RedRabbitType",
